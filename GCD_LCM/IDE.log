@@ -1,0 +1,14 @@
+15:25:52 DEBUG : Logs will be stored at 'C:/SOURCE/HE-THONG-NHUNG/GCD_LCM/IDE.log'.
+15:25:55 INFO  : Launching XSCT server: xsct.bat -n  -interactive C:\SOURCE\HE-THONG-NHUNG\GCD_LCM\temp_xsdb_launch_script.tcl
+15:25:55 INFO  : Registering command handlers for Vitis TCF services
+15:25:55 INFO  : Platform repository initialization has completed.
+15:25:58 INFO  : XSCT server has started successfully.
+15:25:58 INFO  : plnx-install-location is set to ''
+15:25:58 INFO  : Successfully done query RDI_DATADIR 
+15:25:58 INFO  : Successfully done setting XSCT server connection channel  
+15:25:58 INFO  : Successfully done setting workspace for the tool. 
+15:27:11 INFO  : Result from executing command 'getProjects': design_1_wrapper
+15:27:11 INFO  : Result from executing command 'getPlatforms': xilinx_zcu102_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_202220_1/xilinx_zcu102_base_202220_1.xpfm;xilinx_zcu102_base_dfx_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu102_base_dfx_202220_1/xilinx_zcu102_base_dfx_202220_1.xpfm;xilinx_zcu104_base_202220_1|C:/Xilinx/Vitis/2022.2/base_platforms/xilinx_zcu104_base_202220_1/xilinx_zcu104_base_202220_1.xpfm
+15:27:12 WARN  : An unexpected exception occurred in the module 'platform project logging'
+15:27:12 INFO  : Platform 'design_1_wrapper' is added to custom repositories.
+15:27:14 INFO  : Platform 'design_1_wrapper' is added to custom repositories.

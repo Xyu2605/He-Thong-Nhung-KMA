@@ -1,0 +1,4 @@
+timestamp=[2026-12-29 15:25:54], mode=WORKBENCH_START, duration=0:00:05.017, duration_ms=5017, data={}
+timestamp=[2026-12-29 15:25:54], mode=WORKBENCH_UI_INIT, duration=0:00:00.308, duration_ms=308, data={editors_count=0, platform_editors_count=0, projects_count=0, platform_projects_count=0, active_platform_editor=false, projects=}
+timestamp=[2026-12-29 15:25:55], mode=PLATFORM_REPOSITORY_INIT, duration=0:00:00.264, duration_ms=264, data={}
+timestamp=[2026-12-29 15:27:14], mode=APP_CREATION, duration=0:00:05.223, duration_ms=5223, data={name=gcd_lcm, project_type=sdk, os=standalone, processor=microblaze, runtime=cpp, platform=design_1_wrapper, application_type=application}

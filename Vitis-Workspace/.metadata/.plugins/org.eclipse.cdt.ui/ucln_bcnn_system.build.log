@@ -1,0 +1,6 @@
+09:51:08 **** Incremental Build of configuration Debug for project ucln_bcnn_system ****
+make all 
+Skipping SD card image generation. Reason: "The system project only has applications for microblaze processors."
+
+09:51:08 Build Finished (took 104ms)
+

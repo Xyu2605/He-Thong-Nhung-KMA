@@ -1,0 +1,10 @@
+
+
+OPTION psf_version = 2.1;
+
+BEGIN DRIVER gcd_lcm_32
+	OPTION supported_peripherals = (gcd_lcm_32);
+	OPTION copyfiles = all;
+	OPTION VERSION = 1.0;
+	OPTION NAME = gcd_lcm_32;
+END DRIVER

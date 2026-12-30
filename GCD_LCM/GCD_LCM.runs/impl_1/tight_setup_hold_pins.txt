@@ -1,0 +1,10 @@
++=================================+=================================+====================================================================================+
+| Launch Setup Clock              | Launch Hold Clock               | Pin                                                                                |
++=================================+=================================+====================================================================================+
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[59]/D |
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[63]/D |
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[51]/D |
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[55]/D |
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[61]/D |
+| clk_out1_design_1_clk_wiz_1_0_1 | clk_out1_design_1_clk_wiz_1_0_1 | design_1_i/gcd_lcm_32_0/inst/gcd_lcm_32_v1_0_S00_AXI_inst/u_lcm_core/lcm_reg[49]/D |
++---------------------------------+---------------------------------+------------------------------------------------------------------------------------+

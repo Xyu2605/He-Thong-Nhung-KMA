@@ -1,0 +1,111 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Wed Dec 30 09:42:25 2026
+| Host         : LAPTOP-DSFA99OT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_gcd_lcm_32_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_gcd_lcm_32_0_0 (xilinx.com:user:gcd_lcm_32:1.0) from (Rev. 3) to (Rev. 4)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 16:36:06 2026
+| Host         : LAPTOP-DSFA99OT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_gcd_lcm_32_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_gcd_lcm_32_0_0 (xilinx.com:user:gcd_lcm_32:1.0 (Rev. 3)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 16:27:39 2026
+| Host         : LAPTOP-DSFA99OT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_gcd_lcm_32_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of design_1_gcd_lcm_32_0_0 (xilinx.com:user:gcd_lcm_32:1.0) from (Rev. 2) to (Rev. 3)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 16:26:06 2026
+| Host         : LAPTOP-DSFA99OT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_gcd_lcm_32_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the conversion of design_1_gcd_lcm_32_0_0 (xilinx.com:user:gcd_lcm_32:1.0 (Rev. 2)) to Vivado generation flows.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2022.2 (win64) Build 3671981 Fri Oct 14 05:00:03 MDT 2022
+| Date         : Tue Dec 29 08:36:03 2026
+| Host         : LAPTOP-DSFA99OT running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7a35ticsg324-1L
+------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'design_1_gcd_lcm_32_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of design_1_gcd_lcm_32_0_0 (xilinx.com:user:gcd_lcm_32:1.0) from (Rev. 1) to (Rev. 2)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection Warnings
+----------------------
+
+Detected external port differences while upgrading 'design_1_gcd_lcm_32_0_0'. These changes may impact your design.
+
+
+-Upgraded port order differs after port 's00_axi_aclk'
+
+
